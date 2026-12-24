@@ -10,7 +10,7 @@ recordings: measure, detect events, review them one by one, run whole studies, a
 You need a Mac with Apple silicon (M1 or later) and macOS 14.4 or later. It has been tested on
 macOS 15 only. Nothing else has to be installed: Python and all libraries are inside the app.
 
-1. Download **FlowScope-Studio-0.19.0-macOS-arm64.zip** from
+1. Download **FlowScope-Studio-0.19.1-macOS-arm64.zip** from
    [Releases](https://github.com/thinkerahead/FlowScope/releases/latest).
 2. Double-click the zip, then drag **FlowScope Studio** into **Applications**.
 3. Open it. macOS will block it the first time, because this test version is not signed with an
@@ -24,7 +24,7 @@ Intel Macs are not supported.
 You need 64-bit Windows 10 or 11. Nothing else has to be installed. The app has passed automatic
 checks on a Windows server but has not yet been used by hand on a Windows PC.
 
-1. Download **FlowScope-Studio-0.19.0-Windows-x64.zip** from
+1. Download **FlowScope-Studio-0.19.1-Windows-x64.zip** from
    [Releases](https://github.com/thinkerahead/FlowScope/releases/latest).
 2. Right-click the zip and choose **Extract All**. Do not run the app from inside the zip.
 3. Open the extracted **FlowScope Studio** folder and double-click **FlowScope Studio.exe**. Keep
@@ -40,6 +40,7 @@ checks on a Windows server but has not yet been used by hand on a Windows PC.
    there are far too many, raise **rise**, **smooth over** and the minimum duration.
 4. **Review:** scroll over the trace to zoom in on a peak. Press `N` / `P` for the next or previous
    event, `C` to confirm and `R` to reject. Decisions are saved as you go.
+   Exported event tables mark each decision; keep rows where `counted` is `yes`.
 5. **Batch study** measures many runs with the same settings. **Results &
    figures** collects the results and draws figures.
 
